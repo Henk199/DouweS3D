@@ -1,0 +1,12 @@
+# Douwe-S — masten en lichtposities
+
+`mast4.build(mesh,surface,line,group,ref,main_z,bak_z)` werkt in mm vanaf AP, CL (+BB), BL. `10_Masten` bevat losse meshkanten; `line` bewaart dezelfde lijnen als referentie. Geen solids of lichtbundels. Een licht is één verticale positieas per tekeningsymbool, niet een fotometrisch centrum of een gespecificeerde behuizing.
+
+Bronnen: SC4458-240-01A *Arrangement of signal and navigation light* (`bron4.page(5)`, `lines(5)`), onderprofiel, aanzicht A, drie sneden B-B en legenda. GA SC4458-100-05 via `ga.data()` volgens `uitrusting.md`, oorsprong (−116.19671;195.21916), factor 5400/12.06228. Handles in objectbron. GA bepaalt de plaats op het schip. Maten lichtplan gaan voor op afwijkende GA-symbolen; getekende afstanden zijn benaderingen. Lokale ijking profiel 27,84 PDF-punten per 2000 mm, A 55,8 per 2000. Het onderprofiel is onderbroken, geen globale X-schaal.
+
+- Brugmast X 6526 (532E0), CL 53447. In A vanaf GA-dak 16489 plus 4219, 2000 en 2000: dragerpeilen 20708, 22708, 24708. B-B geeft Y ±600 voor 7/8/7 en expliciet Ø219 voor de mast, alleen weergegeven als lokale snijcirkels (48 kanten). Geen extrapolatie tussen sneden. Dragers en schoren uit A rond u=928,439; ra met ongelijke uiteinden uit GA in mastvlak. Lichtassen vanaf getekende voet tot kaplijn, circa 41–327 boven drager.
+- Profiel bovenste dek 7800 + 12170 voor 1, vervolgens +4500 voor 2 en +2000 voor 10. Dit zijn maatlijnen door de symbolen, geen voetpeilen. 5 staat op 7800 + 12646; maat 657 loopt vanaf de **voetlijn van 1** (v=484,08), niet vanaf 481,50. X voormast 53928, licht 538D5; bakhart volgens 4B852 en planverdeling 4B857/858. Voet 9970 uit GA behouden, niet naar bakdek verplaatst. X licht 2 midden 533F2.
+- Hek: X −1800 volgens 537F2, CL geïnterpreteerd uit symmetrische achteropstelling rond 4B79A. 6 vanaf 9341 + 2543, 3 en 4 telkens 657 en 600 lager. X-offset uit profiel (227,459 − 231,779). GA 53795/537F2 toont duidelijk grotere afstanden en hoogten; niet vermengd met lichtplan.
+- 9: midden lichtkasten volgens profiel 49BF6/7 en front 4ABED/4ABF8, Z 13748–14252. PDF geeft afwijkend voetpeil 7800 + 6010 = 13810. GA-kast aangehouden, geen verplaatsing. Kleur en sector in objectstatus.
+
+Geen zekerheid over exacte dekpassing, stagen buiten het projectievlak, radars, kabels, afscherming, bevestigingen of overige doorsneden. Geen diameters uit lijnbreedtes. Assen zijn geen doorlopend constructienet. Geen Blender-run.

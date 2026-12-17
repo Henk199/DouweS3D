@@ -1,0 +1,7 @@
+# R6 – ruim FR105
+
+`ruim6.build(mesh, surface, line, group, ref, main_z, bak_z)` naast `ruim4` aanroepen. Groep `20_Ruimextra` meenemen inclusief losse mesh-randen. Alle maten in mm vanaf AP/CL/BL. BB positief, SB gespiegeld.
+
+- SC4458-110-01 NORMAL FRAME en 110-02 FINAL 2/2, Bulkhead 5600 off CL PS: CL.1 en CL.2 (FB150×20) op Z8800 en 8300, van |Y|5600 naar 5750. De streeplijnen op v209,58 en 217,50 lopen door in beide eindzones. Acht bruto werkvlakken sluiten op `uitrusting.py` aan bij X22900 en 73080 en stoppen bij de dwarshoofden X18000 en 79600. Geen verdubbeling van lijf of topstrip in `bouw.py`. Eindaansluitingen en plaatselijke onderbrekingen onbekend.
+- In `inspectie.page(3)` na rotatie: FR27 u418,38, FR115 u1394,70, hoofddek v225,42 op Z7800. Schaal (1394,70 − 418,38) / 61600 punt/mm. De langsrijen v331,62 t/m 255,54 met circa 9,51 punt tussenruimte en v244,44 geven nominaal Z1100 t/m 5900 stap 600 en 6600. Alleen aslijnen, geen staal in het ruim. Gemeenschappelijke achtergrens FR29; onder de lage banktop Z3750 stoppen bij FR100 (u1228,26), boven de bank bij FR105 (u1283,76) of eerder bij FR103 (u1261,56 voor Z4100 en 5300). Werkgrenzen zijn geen lasnaden.
+- GA-tankprofiel en bestaande GA-vlakken: de hoge bank blijft FR105–115, 7000; boordmeting 7040 niet verwerkt. Geen bewezen horizontaal deksel op Z7100. Geen extra dwarsschot over `ruim4` heen. Uit GA-profiel en 110-02 blad 1/2 en 2/2 zijn positie, breedte en sportverdeling van ruimladders niet eenduidig bepaald; niet gemodelleerd.

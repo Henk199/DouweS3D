@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import { LibreDwg, Dwg_File_Type } from '@mlightcad/libredwg-web';
+const root='Douwe-S-bronmodel/bronnen/';
+const lib=await LibreDwg.create();
+const file=fs.readFileSync(root+fs.readdirSync(root).find(f=>f.endsWith('.dwg')));
+const dwg=lib.dwg_read_data(file,Dwg_File_Type.DWG);
+const db=lib.convert(dwg);
+console.log(db.entities.length,db.entities.find(e=>e.type==='LINE'));
+fs.writeFileSync('ga.json',JSON.stringify(db.entities));
+lib.dwg_free(dwg);

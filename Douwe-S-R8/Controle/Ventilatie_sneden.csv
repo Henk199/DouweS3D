@@ -1,0 +1,5 @@
+﻿object,Z_mm,lengte_mm,breedte_mm,X_min_mm,Y_min_mm
+Vent_voor_BB,11500,1000.0,1000.0,82000.0,2050.0
+Vent_achter_BB,10000,793.0,1400.0,11700.0,615.0
+Vent_voor_SB,11500,1000.0,1000.0,82000.0,-3050.0
+Vent_achter_SB,10000,793.0,1393.0,11700.0,-2015.0
